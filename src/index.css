@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-[#E5E7EB] antialiased min-h-screen font-sans;
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.neon-cyan {
+  @apply text-[#22D3EE];
+  text-shadow: 0 0 10px rgba(34, 211, 238, 0.4);
+}
+
+.neon-rose {
+  @apply text-[#FB7185];
+  text-shadow: 0 0 10px rgba(251, 113, 133, 0.4);
+}
+
+.neon-amber {
+  @apply text-[#FBBF24];
+  text-shadow: 0 0 10px rgba(251, 191, 36, 0.4);
+}
+
+.gradient-border {
+  background: linear-gradient(to bottom right, #22D3EE, #FB7185);
+  padding: 1px;
+}
+
